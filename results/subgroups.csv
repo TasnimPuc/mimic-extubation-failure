@@ -1,0 +1,10 @@
+group,value,n,failures,auroc
+careunit,Cardiac Vascular Intensive Care Unit (CVICU),230,36,0.80684421534937
+careunit,Coronary Care Unit (CCU),129,23,0.849056603773585
+careunit,Medical Intensive Care Unit (MICU),526,103,0.7209713328283871
+careunit,Medical/Surgical Intensive Care Unit (MICU/SICU),243,45,0.7395061728395061
+careunit,Surgical Intensive Care Unit (SICU),273,47,0.7346074185652418
+careunit,Trauma SICU (TSICU),253,53,0.8118867924528301
+vent_duration,24–48 h,682,92,0.7281319086219602
+vent_duration,2–7 d,805,163,0.7470806337557097
+vent_duration,> 7 d,254,78,0.7687208624708624
