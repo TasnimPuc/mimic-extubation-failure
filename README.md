@@ -1,5 +1,7 @@
 # Extubation Failure Predictor — MIMIC-IV 🫁
 
+![repo health](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/TasnimPuc/bd-rooftop-solar-calculator/main/.github/health/badge.json)
+
 Failed extubation (re-intubation soon after the breathing tube is removed) is linked to longer ICU stays and higher
 mortality. This repo predicts, **at the moment of a planned extubation**, whether the patient will need
 **re-intubation within 48 h**. It uses the full MIMIC-IV ICU cohort on BigQuery and the **mimic-code ventilation
